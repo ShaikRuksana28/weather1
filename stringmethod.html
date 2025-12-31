@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //charAt()
+        let greet="hello";
+        console.log(greet.charAt(1));//e
+
+        //charCodeAt()
+        console.log(greet.charCodeAt(1));//101
+
+        //toUpperCase & toLowerCase
+        console.log(greet.toUpperCase());
+        console.log(greet.toLowerCase());
+
+        //slice
+        let fruits="apple, Banana, Kiwi"
+        console.log(fruits.slice(7,13));
+
+        //trim,trimstart,//trimend
+        let spaced="   hello world   "
+        console.log(spaced.trim());
+        onsole.log(spaced.trimStart());
+        onsole.log(spaced.trimEnd());
+
+        //padstart and padend
+        //adds "0" before "5" to make it 4 characters
+        //adds "x" after "5" to make it 4 characters
+        let num="5";
+        console.log(num.padStart(4,"0"))//00005
+        onsole.log(num.padEnd(4,"x"));//5xxxx
+
+        //replace&replaceall
+        let sentence="Microsoft and MICROSOFT"
+        
+    </script>
+</body>
+</html>

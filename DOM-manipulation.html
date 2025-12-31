@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" width="device-width , initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <!--Container where elements will be added-->
+        <div id="myContainer"></div>
+        <script>
+            //create the heading element
+            let h1Element=document.createElement("h1");
+            console.log(h1Element);
+            h1Element.textContent="Web Technologies";
+            //get the div container
+            let containerElement=document.getElementById("myContainer");
+            //Append the heading to the container
+            containerElement.appendChild(h1Element);
+            //create a button element
+            let btnElement=document.createElement("button");
+            btnElement.textContent="change Heading";
+            //append the button to the container
+            containerElement.appendChild(btnElement);
+            //optional:add functionally to change the heading text on button
+            btnElement.onclick=function(){
+                h1Element.textContent="frontend development";
+            };
